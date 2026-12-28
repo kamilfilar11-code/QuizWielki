@@ -1,0 +1,5 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wielki Teleturniej</title><link rel="stylesheet" href="/style.css"></head>
+<body><main id="app"><header><div class="brand">★ WIELKI TELETURNIEJ</div><div id="status">Połączono z grą</div></header>
+<section id="home" class="panel"><h1>WIELKI<br><span>TELETURNIEJ</span></h1><p>Wiedza • Refleks • Kreatywność • Emocje</p><p class="small">JASŁO • JANUSZKOWICE • SIEKLÓWKA • WIELUŃ</p><div class="actions"><button id="hostBtn">Utwórz pokój na TV</button><div class="join"><input id="code" placeholder="KOD POKOJU"><input id="name" placeholder="Twój pseudonim"><button id="joinBtn">Dołącz telefonem</button></div></div></section>
+<section id="game" class="hidden"><div class="topline"><span id="roundName"></span><span id="timer"></span></div><h2 id="message"></h2><div id="roomCode" class="code"></div><div id="content"></div><div id="players" class="players"></div><div id="hostControls"></div></section>
+</main><script src="/socket.io/socket.io.js"></script><script src="/app.js"></script></body></html>
